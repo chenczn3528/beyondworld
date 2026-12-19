@@ -3321,5 +3321,45 @@
       "xia",
       "guan"
     ]
+  },
+  "一念既明": {
+    "full": "yinianjiming",
+    "initials": "ynjm",
+    "syllables": [
+      "yi",
+      "nian",
+      "ji",
+      "ming"
+    ]
+  },
+  "怦然心动": {
+    "full": "pengranxindong",
+    "initials": "prxd",
+    "syllables": [
+      "peng",
+      "ran",
+      "xin",
+      "dong"
+    ]
+  },
+  "莫失莫忘": {
+    "full": "moshimowang",
+    "initials": "msmw",
+    "syllables": [
+      "mo",
+      "shi",
+      "mo",
+      "wang"
+    ]
+  },
+  "光阴内外": {
+    "full": "guangyinneiwai",
+    "initials": "gynw",
+    "syllables": [
+      "guang",
+      "yin",
+      "nei",
+      "wai"
+    ]
   }
 }
